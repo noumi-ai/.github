@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/noumi-ai/presales-resources"><strong>Presales Templates &amp; Library (165)</strong></a> ·
   <a href="https://github.com/noumi-ai/presales-skills"><strong>Curated Presales AI Skills (76)</strong></a> ·
+  <a href="https://github.com/noumi-ai/project-memes"><strong>Project Memes</strong></a> ·
   <a href="https://noumi.ai/resources?utm_source=github-org"><strong>Web Library (No Sign-Up)</strong></a> ·
   <a href="https://noumi.ai?utm_source=github-org"><strong>noumi.ai</strong></a> ·
   <a href="https://x.com/noumi_ai"><strong>X (@noumi_ai)</strong></a>
@@ -42,6 +43,7 @@
 | :--- | :--- | :--- |
 | **[`noumi-ai/presales-resources`](https://github.com/noumi-ai/presales-resources)** | **Full 165-asset presales directory** (87 editable Excel/Word/PPTX/Draw.io templates + 76 curated AI skills + 2 reference guides) organized across 10 deal stages with full author/license metadata. | [Browse All 10 Stages →](https://github.com/noumi-ai/presales-resources#all-10-presales-deal-stages-165-assets) |
 | **[`noumi-ai/presales-skills`](https://github.com/noumi-ai/presales-skills)** | **76 curated open-source AI Agent Skills (`SKILL.md`)** mirrored unmodified with all supporting `references/` and upstream `LICENSE_NOTICE.txt` files. | [Attribution &amp; Full Directory →](https://github.com/noumi-ai/presales-skills/blob/main/THIRD_PARTY_NOTICES.md) |
+| **[`noumi-ai/project-memes`](https://github.com/noumi-ai/project-memes)** | Memes about live demos, RFP deadlines, requirements workshops, scope creep, and delivery handoffs. | [Browse Project Memes](https://github.com/noumi-ai/project-memes#find-memes-by-role) |
 
 ---
 
